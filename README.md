@@ -172,6 +172,12 @@ Rather than a winner-take-all monopoly, the sector remains **highly fragmented**
 
 ---
 
+
+9. **[gmapsscraper / gmapsscraper](https://github.com/gmapsscraper/gmapsscraper)** [![GitHub_Stars](https://img.shields.io/github/stars/gmapsscraper/gmapsscraper?style=social&color=white)](https://github.com/gmapsscraper/gmapsscraper/stargazers)
+   - **Overview:** Open-source Google Maps scraper and lead extractor available as a Chrome extension, REST API, and MCP server. Pulls business names, phone numbers, emails, and ratings for local B2B prospect lists.
+   - **Key Capabilities:** Freemium hosted product at gmapsscraper.io, MCP package `@gmapsscraper/mcp` for Claude/Cursor clients.
+   - **Tech Stack:** TypeScript / Chrome Extension / MCP.
+
 ## 🤝 How to Contribute
 
 We welcome community contributions! Follow these steps to submit a new SaaS platform or open-source tool:
