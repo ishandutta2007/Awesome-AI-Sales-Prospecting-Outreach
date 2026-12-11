@@ -67,6 +67,7 @@ Rather than a winner-take-all monopoly, the sector remains **highly fragmented**
 | **[Amplemarket](https://www.amplemarket.com/)** | **$600/mo** billed annually (Startup plan, includes 2 user seats) | **14-day free trial** (sales-assisted onboarding / qualification); no permanent free plan | **~$50M–$100M Valuation** (~$15M–$16.6M ARR) | Consolidated all-in-one prospecting suite integrating verified lead data, intent signals, AI email drafting, and inbox deliverability warmup. |
 | **[Instantly](https://instantly.ai/)** | **$47/mo** (Growth tier: 1,000 contacts, 5,000 emails/mo, unlimited warmup) | **14-day free trial** (250 contacts, 1,000 emails sending test); no permanent free plan | **Bootstrapped (~$38M–$80M ARR)** | High-volume outbound engine featuring unlimited email account connections, automated account warm-up, and add-on AI lead search/enrichment credits. |
 | **[Regie.ai](https://www.regie.ai/)** | **$41–$49/mo** (Pro tier: includes 5,000 credits/mo) | **Free plan forever**: **250 one-time credits** per user (up to 10 users); no credit card required | **Series B Venture-Backed (~$8M–$15.5M ARR**; $65M+ raised) | AI prospecting platform (RegieGO) featuring credit-based autonomous research, contact enrichment, personalized drafts, and direct dialer. |
+| **[Leadsets](https://www.leadsets.ai/)** | **$29/mo** | **Free plan**: 1,000 enrichments plus 100 search records, no card | Undisclosed (private) | B2B people and company search, enrichment and work-email verification for AI agents over a remote MCP server and REST API. |
 
 ---
 
